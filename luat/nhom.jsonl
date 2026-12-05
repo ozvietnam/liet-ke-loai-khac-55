@@ -1,0 +1,75 @@
+{"id": "nhom:5501:ct:1#1", "text": "Nhóm này gồm tô filament tổng hợp được sản xuất như mô tả trong Chú giải tổng quát của Chương này, chỉ khi nó đáp ứng các chỉ tiêu kỹ thuật sau (xem Chú giải 1 đầu Chương):"}
+{"id": "nhom:5501:ct:2#1", "text": "(A) Chiều dài của tô trên 2m."}
+{"id": "nhom:5501:ct:3#1", "text": "(B) Tô phải không xoắn hoặc xoắn dưới 5 vòng xoắn trên 1 mét."}
+{"id": "nhom:5501:ct:4#1", "text": "(C) Độ mảnh mỗi filament dưới 67 decitex."}
+{"id": "nhom:5501:ct:5#1", "text": "(D) Tô phải được kéo duỗi, tức là không thể kéo dãn quá 100 % chiều dài của nó."}
+{"id": "nhom:5501:ct:6#1", "text": "(E) Tổng độ mảnh của tơ phải trên 20.000 decitex."}
+{"id": "nhom:5501:ct:7#1", "text": "Yêu cầu đưa ra trong đoạn (D) để đảm bảo rằng tô ở trạng thái sẵn sàng để chuyển thành xơ staple. "}
+{"id": "nhom:5501:ct:7#2", "text": "Sau khi ép đùn, các sợi filament tổng hợp chưa được định hướng đủ và phải được kéo duỗi để làm định hướng các phân tử của chúng và tạo cho chúng các đặc tính cần thiết. "}
+{"id": "nhom:5501:ct:7#3", "text": "Tô đã kéo duỗi giữ được độ đàn hồi nhất định nhưng thông thường đứt khi đang được kéo dãn nhỏ hơn đáng kể so với 100% chiều dài của nó. "}
+{"id": "nhom:5501:ct:7#4", "text": "Mặt khác tô chưa kéo duỗi có thể được kéo dãn tới 3 đến 4 lần chiều dài của nó trước khi đứt."}
+{"id": "nhom:5501:ct:8#1", "text": "Tô thuộc nhóm này thông thường được sử dụng để sản xuất sợi từ xơ staple tổng hợp hoặc bằng cách:"}
+{"id": "nhom:5501:ct:9#1", "text": "(1) Cắt thành xơ staple và sau đó được chuyển thành cúi sợi, sợi thô và sợi bằng các quá trình gia công tương tự như các quá trình dùng cho bông hoặc lông cừu; "}
+{"id": "nhom:5501:ct:9#2", "text": "hoặc"}
+{"id": "nhom:5501:ct:10#1", "text": "(2) Được chuyển thành cúi (top) bằng quá trình “biến tô thành cúi” (tow-to-top) (xem Chú giải của nhóm 55.06) và sau đó thành sợi."}
+{"id": "nhom:5501:ct:11#1", "text": "Nhóm này không bao gồm:"}
+{"id": "nhom:5501:ct:12#1", "text": "(a) Các cụm sợi filament tổng hợp thoả mãn các điều kiện của mục (A), (B) và (C) ở trên có độ mảnh không quá 20.000 decitex hoặc bất kể tổng độ mảnh là bao nhiêu đối với trường hợp các filament chưa được kéo duỗi (nhóm 54.02)."}
+{"id": "nhom:5501:ct:13#1", "text": "(b) Các cụm sợi filament tổng hợp (mỗi filament có độ mảnh từ 67 decitex trở lên), không xoắn hoặc xoắn dưới 5 vòng xoắn trên mét, đã hoặc chưa được kéo duỗi, và bất kể tổng độ mảnh là bao nhiêu (nhóm 54.04 nếu không có mặt cắt ngang nào của từng sợi filament quá 1mm hoặc nếu không thi được xếp vào Chương 39)."}
+{"id": "nhom:5501:ct:14#1", "text": "(c) Tô filament tổng hợp thoả mãn các điều kiện (B) và (C) ở trên, nhưng có chiều dài không quá 2m, đã hoặc chưa được kéo duỗi và bất kể tổng độ mảnh là bao nhiêu (nhóm 55.03)."}
+{"id": "nhom:5502:ct:1#1", "text": "Ngoại trừ của Chú giải 1 (d) của Chương này, Chú giải nhóm 55.01 được áp dụng, một cách tương tự, với các mặt hàng của nhóm này."}
+{"id": "nhom:5503:ct:1#1", "text": "Các loại xơ của nhóm này được sản xuất như mô tả trong Chú giải tổng quát của Chương này."}
+{"id": "nhom:5503:ct:2#1", "text": "Xơ staple tổng hợp thường được ép-đóng gói thành kiện. "}
+{"id": "nhom:5503:ct:2#2", "text": "Nói chung các xơ có chiều dài đồng đều, điều này phân biệt chúng với phế liệu của nhóm 55.05."}
+{"id": "nhom:5503:ct:3#1", "text": "Nhóm cũng bao gồm tô filament tổng hợp có chiều dài không quá 2 m miễn là mỗi filament có độ mảnh dưới 67 decitex. "}
+{"id": "nhom:5503:ct:3#2", "text": "Tô filament tổng hợp có chiều dài trên 2 m bị loại trừ (nhóm 54.02 hoặc 55.01)."}
+{"id": "nhom:5503:ct:4#1", "text": "Xơ staple tổng hợp đã được chải thô, chải kỹ hoặc được gia công cách khác để kéo sợi cũng bị loại trừ (nhóm 55.06)."}
+{"id": "nhom:5504:ct:1#1", "text": "Chú giải chi tiết của nhóm 55.03 được áp dụng, một cách tương tự, với các mặt hàng của nhóm này."}
+{"id": "nhom:5505:ct:1#1", "text": "Nhóm này cũng bao gồm các phế liệu xơ nhân tạo (sợi filament và xơ staple, xem Chú giải tổng quát của Chương 54) và gồm:"}
+{"id": "nhom:5505:ct:2#1", "text": "(1) Phế liệu xơ (phế liệu mềm) như xơ tương đối dài thu được dưới dạng phế liệu trong quá trình hình thành và gia công sợi filament; "}
+{"id": "nhom:5505:ct:2#2", "text": "xơ ngắn thu được dưới dạng phế liệu từ quá trình chải thô, chải kỹ và các quá trình gia công khác chuẩn bị cho kéo sợi từ xơ staple (ví dụ phế liệu xơ, các miếng đứt đoạn nhỏ từ các lớp bông, cúi hoặc sợi thô...)."}
+{"id": "nhom:5505:ct:3#1", "text": "(2) Phế liệu sợi (phế liệu cứng) tức là sợi đứt, sợi thắt nút hoặc sợi rối được gom lại dưới dạng phế liệu trong quá trình kéo sợi, xe sợi, guồng sợi, dệt thoi, dệt kim v.v."}
+{"id": "nhom:5505:ct:4#1", "text": "(3) Nguyên liệu tái chế, tức là xơ có được bằng cách xé các miếng vải vụn hoặc sợi thành các xơ thành phần."}
+{"id": "nhom:5505:ct:5#1", "text": "Phế liệu như vậy được xếp vào nhóm này cho dù đã hoặc chưa được tẩy trắng hoặc nhuộm, miễn là nó chưa được chải thô, chải kỹ hoặc gia công cách khác để kéo sợi."}
+{"id": "nhom:5505:ct:6#1", "text": "Nhóm này không bao gồm:"}
+{"id": "nhom:5505:ct:7#1", "text": "(a) Mền xơ, bông (nhóm 30.05 hoặc 56.01)."}
+{"id": "nhom:5505:ct:8#1", "text": "(b) Xơ phế liệu đã được chải thô, chải kỹ, hoặc gia công cách khác để kéo sợi (nhóm 55.06 hoặc 55.07)."}
+{"id": "nhom:5505:ct:9#1", "text": "(c) Xơ vụn và bụi xơ và kết xơ từ công nghiệp dệt (nhóm 56.01)."}
+{"id": "nhom:5505:ct:10#1", "text": "(d) Vải vụn mới hoặc cũ (Chương 63)."}
+{"id": "nhom:5506:ct:1#1", "text": "Nhóm này bao gồm các loại xơ staple tổng hợp (kể cả các phế liệu của xơ staple tổng hợp hoặc phế liệu sợi filament) đã qua các xử lý như chải thô, chải kỹ hoặc các xử lý khác để kéo sợi."}
+{"id": "nhom:5506:ct:2#1", "text": "Trong quá trình chải thô, xơ staple và xơ phế liệu được đi qua máy làm cho các xơ ít nhiều được song song và cho ra dưới dạng màng xơ rộng hoặc lớp bông, các sản phẩm này sau đó thông thường được gom lại thành cúi (một dải xơ được kết hợp lại lỏng lẻo mà không có xoắn)."}
+{"id": "nhom:5506:ct:3#1", "text": "Trong quá trình chải kỹ, cúi chải thô được đi qua máy lần nữa làm cho các xơ gần như hoàn toàn song song và, trong trường hợp phế liệu, thì loại bỏ các xơ ngắn (xơ vụn (noil)). "}
+{"id": "nhom:5506:ct:3#2", "text": "Cúi chải kỹ luôn luôn được quấn thành cuộn hoặc cuộn hình cầu, được biết đến là “top”."}
+{"id": "nhom:5506:ct:4#1", "text": "Top cũng được làm trực tiếp từ filament bằng quá trình được biết đến dưới tên gọi “biến tô thành top” (top to tow)."}
+{"id": "nhom:5506:ct:5#1", "text": "Tô được đi qua một thiết bị kéo đứt hoặc cắt các filament mà không làm rối loạn tính liên tục hoặc sự sắp xếp song song của chúng. "}
+{"id": "nhom:5506:ct:5#2", "text": "Thao tác này có thể thực hiện, ví dụ bằng cách đưa tô đi qua các trục quay với tốc độ khác nhau, do vậy gây ra một lực kéo làm đứt các filament; "}
+{"id": "nhom:5506:ct:5#3", "text": "hoặc các trục răng có thể kéo đứt các filament bằng cách ép trực tiếp; "}
+{"id": "nhom:5506:ct:5#4", "text": "hoặc tô có thể được cắt theo đường chéo bằng cơ cấu dao. "}
+{"id": "nhom:5506:ct:5#5", "text": "Trong khi đi qua máy, tô sẽ được kéo dãn thành cúi (sliver). "}
+{"id": "nhom:5506:ct:5#6", "text": "Các quá trình này tránh cắt tô thành các xơ staple và loại bỏ quá trình chải thô hoặc thông thường là cả chải thô và chải kỹ."}
+{"id": "nhom:5506:ct:6#1", "text": "Cúi (sliver) dù được sản xuất bằng quá trình chải thô, chải kỹ hoặc bằng quá trình “biến tô thành top” được kéo dài thành sợi thô (roving) - là dòng các xơ song song mảnh hơn có độ xoắn nhẹ - có thể được kéo thành sợi trong một công đoạn."}
+{"id": "nhom:5506:ct:7#1", "text": "Nhóm này không bao gồm mền xơ, bông (nhóm 30.05 hoặc 56.01)."}
+{"id": "nhom:5507:ct:1#1", "text": "Chú giải chi tiết của nhóm 55.06 được áp dụng, một cách tương tự, với các mặt hàng của nhóm này."}
+{"id": "nhom:5508:ct:1#1", "text": "Nhóm này bao gồm các chỉ khâu ở các dạng và theo các điều kiện mô tả trong Phần (I) (B) (4) của Chú giải tổng quát của Phần XI."}
+{"id": "nhom:5508:ct:2#1", "text": "Tuy nhiên, nếu chỉ khâu như vậy thuộc phạm vi định nghĩa về dây xe v.v (xem Phần (I) (B) (2) của Chú giải tổng quát của Phần XI) thì bị loại trừ khỏi nhóm này (nhóm 56.07)."}
+{"id": "nhom:5508:ct:3#1", "text": "Chỉ khâu được phân loại trong nhóm này cho dù đã hoặc chưa được đóng gói để bán lẻ hoặc đã qua các quá trình nêu tại Phần (I) (B) (1) của Chú giải tổng quát của Phần XI."}
+{"id": "nhom:5509:ct:1#1", "text": "Nhóm này bao gồm sợi (trừ chỉ khâu), cho dù là sợi đơn hay sợi xe (folded) thu được từ việc kéo sợi thô làm từ xơ staple tổng hợp thuộc nhóm 55.06."}
+{"id": "nhom:5509:ct:2#1", "text": "Tuy nhiên, sợi từ xơ staple tổng hợp không được xếp trong nhóm này nếu chúng được đóng gói để bán lẻ (nhóm 55.11) hoặc nếu thuộc phạm vi định nghĩa về dây xe, chão bện,...(nhóm 56.07) (xem Phần (I) (B) (2) và (3) của Chú giải tổng quát của Phần XI)."}
+{"id": "nhom:5509:ct:3#1", "text": "Nhóm này bao gồm sợi đã được xử lý như nêu tại Phần (I) (B) (1) của Chú giải tổng quát Phần XI."}
+{"id": "nhom:5510:ct:1#1", "text": "Chú giải chi tiết của nhóm 55.09 được áp dụng, một cách tương tự, với các mặt hàng của nhóm này."}
+{"id": "nhom:5511:ct:1#1", "text": "Nhóm này bao gồm các loại sợi (trừ chỉ khâu) làm từ xơ staple nhân tạo, đã được đóng gói để bán lẻ, tức là, ở các dạng và đáp ứng điều kiện nêu tại Phần (I) (B) (3) của Chú giải tổng quát Phần XI."}
+{"id": "nhom:5512:ct:1#1", "text": "Nhóm này bao gồm các loại vải dệt (được định nghĩa trong Phần (I) (C) của Chú giải tổng quát của Phần XI) có tỷ trọng xơ staple tổng hợp từ 85% trở lên. "}
+{"id": "nhom:5512:ct:1#2", "text": "Loại vải này rất đa dạng, được dùng trong may mặc quần áo, rèm hoặc vải dệt trang trí và vải trải bàn, chăn, khăn tắm,... v.v."}
+{"id": "nhom:5512:ct:2#1", "text": "Băng, đã tẩm thuốc hoặc đã đóng gói để bán lẻ thì bị loại trừ (nhóm 30.05)."}
+{"id": "nhom:5513:ct:1#1", "text": "Nhóm này bao gồm các loại vải dệt thoi được định nghĩa trong Phần (I) (C) của Chú giải tổng quát Phần XI."}
+{"id": "nhom:5513:ct:2#1", "text": "Nhóm này bao gồm các loại vải trên nếu chúng được phân loại như vải làm từ xơ staple tổng hợp bằng cách áp dụng Chú giải 2 của Phần XI (xem Phần (I) (A) của Chú giải tổng quát của Phần XI) và nếu chúng đáp ứng được các tiêu chuẩn kỹ thuật sau:"}
+{"id": "nhom:5513:ct:3#1", "text": "(a) Có tỷ trọng xơ staple tổng hợp dưới 85%;"}
+{"id": "nhom:5513:ct:4#1", "text": "(b) Được pha chủ yếu hoặc pha duy nhất với bông;"}
+{"id": "nhom:5513:ct:5#1", "text": "(c) Trọng lượng không vượt quá 170g/m2."}
+{"id": "nhom:5513:ct:6#1", "text": "Băng, đã tẩm thuốc hoặc đã đóng gói để bán lẻ thì bị loại trừ (nhóm 30.05)."}
+{"id": "nhom:5514:ct:1#1", "text": "Chú giải chi tiết của nhóm 55.13 được áp dụng, một cách tương tự, cho các mặt hàng thuộc nhóm này."}
+{"id": "nhom:5515:ct:1#1", "text": "Nhóm này bao gồm vải dệt thoi (được định nghĩa trong Phần (I) (C) của Chú giải tổng quát Phần XI) được làm bằng sợi từ xơ staple tổng hợp. "}
+{"id": "nhom:5515:ct:1#2", "text": "Tuy nhiên, cần chú ý rằng nhóm này chỉ bao gồm vải dệt thoi đã được pha như định nghĩa tại Chú giải 2 của Phần XI, trừ những loại được nêu trong các nhóm trước của Chương này hoặc được chi tiết trong phần hai của Phần XI (thường thuộc Chương 58 và Chương 59)."}
+{"id": "nhom:5515:ct:2#1", "text": "Băng, đã tẩm thuốc hay đã đóng gói để bán lẻ bị loại trừ (nhóm 30.05)."}
+{"id": "nhom:5516:ct:1#1", "text": "Nhóm này bao gồm vải dệt thoi (được định nghĩa trong Phần (I) (C) của Chú giải tổng quát cho Phần XI) được làm bằng sợi từ xơ staple tái tạo. "}
+{"id": "nhom:5516:ct:1#2", "text": "Loại vải này rất đa dạng, được dùng trong may mặc quần áo, rèm hoặc vải dệt trang trí và vải trải bàn, chăn, khăn tắm,... v.v."}
+{"id": "nhom:5516:ct:2#1", "text": "Băng, đã tẩm thuốc hay đã đóng gói để bán lẻ thì bị loại trừ (nhóm 30.05)."}
